@@ -6,31 +6,31 @@ title: Objectifs du projet
 
 # Objectifs du projet
 
-L’objectif est de concevoir et de réaliser en groupe une machine fonctionnelle qui respecte les critères définis par le professeur. Ce projet mobilise plusieurs domaines, notamment la conception, l’automatisme et la programmation. La machine devra préparer des boissons en distribuant les quantités prévues pour chaque recette.
+L’objectif est de concevoir et de réaliser en groupe une machine fonctionnelle qui respecte certains critères : plusieurs recettes de "cocktails" doivent être paramétrées dans l'automate  et sélectionnables depuis l'IHM, créer une nouvelle recette depuis l'IHM, gérer les quantités dosées pour chaque liquide, détecter la position et la présence des verres, concevoir une machine esthétique, et réaliser un jumeau numérique permettant de tester le système complet. Ce projet mobilise plusieurs domaines, notamment la conception, l’automatisme et la programmation. La machine devra être capable de préparer des cocktails, en distribuant les quantités prévues pour chaque recette.
 
 ## Contexte
 
 Ce projet pédagogique est réalisé par le groupe 6.2 dans le cadre de la formation d’ingénieur à UniLaSalle Amiens, pour l’année 2026-2027. Il porte sur la conception d’un système de dosage de liquides et s’inscrit dans un travail de plus de 100 heures réparties sur deux semestres.
 
-Le groupe souhaite faciliter la préparation de boissons composées de plusieurs liquides, en proposant une machine capable de distribuer les quantités prévues pour chaque recette.
+Le groupe souhaite faciliter la préparation de cocktails composées de plusieurs liquides, en proposant une machine capable de distribuer les quantités prévues pour chaque recette.
 
 ## Problème et public cible
 
 La préparation d’une boisson composée de plusieurs liquides demande de mesurer et de verser chaque ingrédient. Cette opération peut prendre du temps et rendre les quantités moins régulières d’une préparation à l’autre.
 
-Le projet s’adresse aux personnes qui utiliseront la machine, notamment les étudiants et les utilisateurs autorisés. Le besoin est de leur permettre de choisir une boisson et d’obtenir une préparation réalisée selon une recette et une quantité définies. L’utilisateur doit également pouvoir savoir si les boissons nécessaires à sa préparation sont encore disponibles.
+Le projet s’adresse aux personnes qui utiliseront la machine, notamment les étudiants et les utilisateurs autorisés. L'objectif est de leur permettre de choisir un mélange, puis d’obtenir une préparation réalisée selon une recette et une quantité définies. L’utilisateur doit également pouvoir suivre si les liquides nécessaires à sa préparation sont encore disponibles.
 
 ## Cahier des charges
 
-### 1. Objectif
+### 1. Objectifs
 
-Concevoir une machine capable de préparer des cocktails en dosant automatiquement plusieurs boissons, puis de déplacer le verre à l’aide d’un plateau rotatif et d’un convoyeur.
+Concevoir une machine capable de préparer des cocktails en dosant automatiquement plusieurs boissons, puis de déplacer le verre à l’aide d’un convoyeur et d’un plateau rotatif.
 
-### 2. Fonctionnement attendu
+### 2. Fonctions attendues
 
 - L’utilisateur s’identifie avec une carte RFID et choisit un cocktail depuis l’application ou l’IHM.
 - La machine dose les boissons avec six pompes.
-- Le système calcule le volume utilisé pour chaque boisson et met à jour le stock estimé des bouteilles.
+- Le système calcule le volume utilisé pour chaque boisson et met automatiquement à jour la quantité restante de chacun.
 - L’application avertit l’utilisateur lorsqu’une boisson approche de l’épuisement. Cette estimation repose sur les doses distribuées, sans capteur de niveau dans les bouteilles.
 - La machine détecte la présence et la position du verre. Aucun liquide ne doit être versé si le verre est absent ou mal positionné.
 - Un servomoteur commande l’ouverture et la fermeture de la porte grâce à un mécanisme de piston.
