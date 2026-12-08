@@ -1,17 +1,14 @@
-# Nom du projet
+# Projet 06.02 : Système de dosage de liquides
 
-> [!IMPORTANT]
-> **À modifier** : ce repo a été créé depuis le template de projet du MakerSpace d'Amiens.
-> Remplacez ce README par la présentation de votre projet.
-> Les guides d'utilisation du template sont sur le
-> [site de documentation du MakerSpace](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/).
+Le groupe 6.2 d’UniLaSalle Amiens (parcours Production automatisée et usine connectée, 2026–2027) conçoit une machine qui prépare une boisson en dosant automatiquement les ingrédients d’une recette. Le projet associe mécanique, automatisme, électronique et développement web.
 
-Une phrase qui explique ce que fait le projet et pour qui.
+## Où trouver le projet
 
-- **Documentation :** [site du projet](https://makerspace-amiens.github.io/template-project/) (sources dans [`docs/`](docs/))
-- **Fichiers du projet :** [`project/`](project/) (CAO, électronique, code)
+- [Site de documentation](https://pauc-2025-2026.github.io/Projet-06.02-Syst-me-de-dosage-de-liquides/) : objectifs, conception et journal de bord.
+- [Sources du site de documentation](docs/).
+- [Fichiers techniques du projet](project/).
+- [Suivi des tâches dans GitHub](https://github.com/PAUC-2025-2026/Projet-06.02-Syst-me-de-dosage-de-liquides/issues).
 
 ## Équipe
 
-- Prénom Nom
-- Prénom Nom
+Alexandra, Byron, Charles, Dorian et Nicolas. Voir la [page Équipe et rôles](docs/equipe.md).
