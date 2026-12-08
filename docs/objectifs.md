@@ -6,7 +6,7 @@ title: Objectifs du projet
 
 # Objectifs du projet
 
-Le groupe 6.2 conçoit un système automatique de dosage de liquides à UniLaSalle Amiens (2026–2027). La machine doit préparer une boisson à partir d’une recette, distribuer le volume prévu pour chaque ingrédient et acheminer le gobelet jusqu’à sa mise à disposition.
+Le groupe 6.2 conçoit un système automatique de dosage de liquides à UniLaSalle Amiens (2026–2027), sur deux semestres et plus de 100 heures. La machine doit préparer une boisson à partir d’une recette, distribuer le volume prévu pour chaque ingrédient et acheminer le gobelet jusqu’à sa mise à disposition.
 
 ## Usages attendus
 
@@ -40,3 +40,25 @@ L’arbitrage entre deux commandes Web et IHM simultanées, le traitement des er
 - Dépôt Git, site de documentation et présentation de soutenance avec une vidéo de deux minutes.
 
 La maquette et les simulations ne valent pas validation sur la machine.
+
+## Fonctions et critères détaillés
+
+Les classes de flexibilité F0/F1 reprennent le tableau déjà documenté par le groupe. Les valeurs à mesurer restent à valider.
+
+| Fonction | Critère | Niveau attendu | Flexibilité |
+| --- | --- | --- | --- |
+| FP1 : préparer une boisson | Dosage des ingrédients | Les six pompes délivrent les volumes de la recette ; calibrage par essais. | F0 |
+| FP2 : suivre la consommation | Volume consommé par liquide | Enregistrer les mL distribués, sans capteur de niveau dans les bouteilles. | F0 |
+| FP3 : prévenir l’utilisateur | Alerte de niveau bas | Alerter avant épuisement estimé ; seuil à définir. | F1 |
+| FP4 : identifier l’utilisateur | Lecture RFID | Reconnaître la carte autorisée ; vérifier le crédit avant débit. | F1 |
+| FP5 : sélectionner une recette | Recettes disponibles | Plusieurs recettes sélectionnables depuis l’IHM. | F0 |
+| FP6 : créer une recette | Composition depuis l’IHM | Créer une recette à partir des liquides disponibles. | F1 |
+| FP7 : garantir le dosage | Précision | Tolérance à fixer, puis à vérifier par essais. | F0 |
+| FC1 : déplacer le verre | Plateau et convoyeur | Un moteur pour le plateau et un ou deux envisagés pour le convoyeur. | F1 |
+| FC2 : détecter le verre | Présence et position | Aucun versement si le verre est absent ou mal positionné. | F0 |
+| FC3 : commander la porte | Ouverture et fermeture | Commande de la porte et contrôle d’absence d’obstacle avant fermeture. | F0 |
+| FC4 : commander la machine | Pilotage des actionneurs | L’automate commande les pompes, les moteurs et la porte. | F0 |
+| FC5 : informer l’utilisateur | Signalisation lumineuse | Les LEDs indiquent l’état de la machine. | F1 |
+| FC6 : communiquer avec le Web | Échanges entre les modules | Deux ESP32, Web et Autorisation ; valider les échanges avec l’automate. | F1 |
+| FC7 : adapter l’apparence | Habillage | Conception adaptable à l’espace d’accueil. | F1 |
+| FC8 : simuler le système | Jumeau NX MCD | Tester le cycle complet et visualiser son état. | F1 |
