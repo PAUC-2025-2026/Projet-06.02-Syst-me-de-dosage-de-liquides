@@ -1,13 +1,10 @@
 ---
 layout: default
-title: Alexandra
+title: "Alexandra"
 parent: Journal de bord
 has_children: true
 ---
 
 # Alexandra
 
-{: .a_modifier }
-> Remplacez « Étudiant 1 » par votre prénom et votre nom, **dans le titre de la page
-> (`title:`) et dans le `parent:` de chacune de vos séances** : c'est ce qui
-> relie vos séances à votre page.
+Séances et contributions de Alexandra. Les fiches sont accessibles dans le menu du journal.
